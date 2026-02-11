@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f7fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    text-align: center;
+    border-top: 5px solid #1f4e79;
+}
+
+h1 {
+    color: #1f4e79;
+    margin-bottom: 30px;
+}
+
+.info p {
+    font-size: 18px;
+    margin: 12px 0;
+    color: #333;
+}
+
+.info span {
+    font-weight: bold;
+    color: #1f4e79;
+}
+
+.footer {
+    margin-top: 30px;
+    font-size: 14px;
+    color: gray;
+}
